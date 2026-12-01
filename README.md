@@ -61,7 +61,7 @@ Visually express any specific needs of a system and disseminate that information
 Create detailed charts that…
 
 
-<img width="745" height="746" alt="image" src="https://github.com/user-attachments/assets/a7787098-6494-46e6-97e9-e0a451bae508" />
+<img width="1288" height="892" alt="image" src="https://github.com/user-attachments/assets/1ef55125-bb9c-46f6-b945-3e685932507d" />
 
 
 
